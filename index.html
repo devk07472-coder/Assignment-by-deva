@@ -182,6 +182,270 @@
         <span class="question">10. What is payroll accounting in Tally?</span>
         <p class="answer"><strong>उत्तर:</strong> टैली में पेरोल का उपयोग कर्मचारियों के वेतन, भत्ते, उपस्थिति और वैधानिक कटौती (PF/ESI) को प्रबंधित करने के लिए किया जाता है।</p>
     </div>
+    
+    <div class="container">
+    <h1>DCA ASSIGNMENT SOLUTIONS (SUBJECTS 5-9)</h1>
+
+    <div class="subject-header">Subject 5: Programming through Python</div>
+    
+    <div class="qa-section">
+        <span class="question">1. Explain the features and advantages of Python. How does it differ from other programming languages?</span>
+        <p class="answer"><strong>उत्तर:</strong> पायथन एक उच्च-स्तरीय (High-level) और इंटरप्रिटेड भाषा है। इसकी मुख्य विशेषता इसकी सरलता और पठनीयता है, क्योंकि इसका सिंटैक्स काफी हद तक अंग्रेजी जैसा है। यह ओपन-सोर्स है और इसमें विशाल 'स्टैंडर्ड लाइब्रेरी' उपलब्ध है। C++ या Java की तुलना में इसमें कम कोड लिखना पड़ता है और यह 'डायनामिकली टाइप्ड' है, यानी वेरिएबल का प्रकार बताने की ज़रूरत नहीं होती।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">2. Describe different data types in Python. Provide examples of how variables are declared and used.</span>
+        <p class="answer"><strong>उत्तर:</strong> पायथन में मुख्य डेटा टाइप हैं: <span class="highlight">Integer</span> (पूर्ण संख्या, उदा. x=10), <span class="highlight">Float</span> (दशमलव संख्या, उदा. y=10.5), <span class="highlight">String</span> (टेक्स्ट, उदा. a="Hello"), और <span class="highlight">Boolean</span> (True/False)। इसमें वेरिएबल डिक्लेयर करने के लिए किसी कीवर्ड की ज़रूरत नहीं होती, बस नाम लिखकर वैल्यू असाइन कर दी जाती है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">3. Explain the different types of operators in Python (Arithmetic, Relational, Logical, Assignment, etc.) with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> पायथन में कई प्रकार के ऑपरेटर्स होते हैं: 1. <span class="highlight">Arithmetic:</span> (+, -, *, /) गणना के लिए। 2. <span class="highlight">Relational:</span> (==, !=, >, <) तुलना के लिए। 3. <span class="highlight">Logical:</span> (and, or, not) लॉजिक जोड़ने के लिए। 4. <span class="highlight">Assignment:</span> (=, +=, -=) वैल्यू देने के लिए।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">4. Discuss the role of if-else and nested if-else statements in Python with suitable examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> इनका उपयोग 'डिसीजन मेकिंग' के लिए होता है। अगर 'if' की शर्त सही है, तो वह ब्लॉक चलेगा, वरना 'else' ब्लॉक। <span class="highlight">Nested if-else</span> का मतलब है एक 'if' के अंदर दूसरा 'if' होना, जिससे जटिल कंडीशन्स को चेक किया जा सके।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">5. Differentiate between for loop and while loop in Python. Write a Python program to print the Fibonacci series using loops.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">For loop</span> का उपयोग तब होता है जब हमें पुनरावृत्ति (Iterations) की संख्या पता हो। <span class="highlight">While loop</span> तब तक चलता है जब तक दी गई शर्त सच रहती है। फाइबोनैचि सीरीज के लिए लूप का उपयोग करके पिछली दो संख्याओं को जोड़कर अगली संख्या प्राप्त की जाती है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">6. What are functions in Python? Explain the difference between built-in functions and user-defined functions with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> फंक्शन कोड का एक पुन: प्रयोज्य (Reusable) ब्लॉक है। <span class="highlight">Built-in</span> फंक्शन जैसे print() और input() पायथन में पहले से होते हैं। <span class="highlight">User-defined</span> फंक्शन वह है जिसे प्रोग्रामर अपनी जरूरत के लिए 'def' कीवर्ड का उपयोग करके बनाता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">7. Compare and contrast Lists, Tuples, and Dictionaries in Python. Give examples where each should be used.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">List</span> परिवर्तनीय (Mutable) है और [] में लिखी जाती है। <span class="highlight">Tuple</span> अपरिवर्तनीय (Immutable) है और () में लिखी जाती है। <span class="highlight">Dictionary</span> की-वैल्यू जोड़े में {} में डेटा स्टोर करती है। डेटा बदलने की जरूरत हो तो लिस्ट का उपयोग करें, सुरक्षा के लिए ट्यूपल का।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">8. Explain the process of reading and writing text files in Python. Write a Python program to read a file and display its content.</span>
+        <p class="answer"><strong>उत्तर:</strong> पायथन में open() फंक्शन का उपयोग होता है। 'r' मोड फाइल पढ़ने के लिए और 'w' मोड लिखने के लिए है। file.read() से डेटा पढ़ा जाता है और file.close() से फाइल को सुरक्षित रूप से बंद किया जाता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">9. Describe the concepts of classes and objects in Python. Write a simple Python program demonstrating the use of a class and object.</span>
+        <p class="answer"><strong>उत्तर:</strong> क्लास (Class) एक ब्लूप्रिंट या खाका है, जबकि ऑब्जेक्ट (Object) उस क्लास का एक वास्तविक उदाहरण है। जैसे 'Human' एक क्लास है और 'Rahul' एक ऑब्जेक्ट है। यह ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग का आधार है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">10. What are exceptions in Python? Explain how try, except, and finally blocks work with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> रनटाइम पर आने वाली त्रुटियों को एक्सेप्शन कहते हैं। <span class="highlight">try</span> में वह कोड होता है जिसमें एरर आ सकता है, <span class="highlight">except</span> उस एरर को संभालता है, और <span class="highlight">finally</span> हमेशा चलता है, चाहे एरर आए या नहीं।</p>
+    </div>
+
+    <div class="subject-header">Subject 6: Information Technology Tools & Network Basics</div>
+
+    <div class="qa-section">
+        <span class="question">1. Explain the evolution of computers and their applications in various fields.</span>
+        <p class="answer"><strong>उत्तर:</strong> कंप्यूटर का विकास एबेकस से शुरू होकर आज के सुपर-कंप्यूटर और AI तक पहुँचा है। आज कंप्यूटर का उपयोग बैंकिंग, शिक्षा (ई-लर्निंग), चिकित्सा (सर्जरी), और रक्षा (मिसाइल कंट्रोल) जैसे हर महत्वपूर्ण क्षेत्र में हो रहा है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">2. Describe different types of input devices and their functions with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> इनपुट डिवाइस कंप्यूटर को निर्देश देते हैं। मुख्य उदाहरण: <span class="highlight">Keyboard</span> (टाइपिंग), <span class="highlight">Mouse</span> (कर्सर कंट्रोल), <span class="highlight">Scanner</span> (फोटो को डिजिटल करना), और <span class="highlight">Joystick</span> (गेम खेलने के लिए)।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">3. Discuss the different generations of computers and their characteristics.</span>
+        <p class="answer"><strong>उत्तर:</strong> कंप्यूटर की 5 पीढ़ियां हैं: 1. वैक्यूम ट्यूब (बहुत बड़े), 2. ट्रांजिस्टर (थोड़े तेज़), 3. IC (छोटे और तेज़), 4. माइक्रोप्रोसेसर (आज के PC), और 5. AI (भविष्य की तकनीक)। हर पीढ़ी के साथ कंप्यूटर छोटे और शक्तिशाली होते गए।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">4. Explain the number systems used in computers (Binary, Octal, Decimal, Hexadecimal).</span>
+        <p class="answer"><strong>उत्तर:</strong> कंप्यूटर <span class="highlight">Binary</span> (0,1) भाषा समझता है। <span class="highlight">Decimal</span> (0-9) इंसान इस्तेमाल करते हैं। <span class="highlight">Octal</span> का बेस 8 और <span class="highlight">Hexadecimal</span> का बेस 16 होता है, जिनका उपयोग मेमोरी मैनेजमेंट में होता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">5. What is an Operating System? Explain its functions and types with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> OS एक सिस्टम सॉफ्टवेयर है जो यूजर और हार्डवेयर के बीच माध्यम है। इसके कार्य: मेमोरी मैनेजमेंट, फाइल कंट्रोल। प्रकार: Single-user (DOS), Multi-user (Windows, Linux), मोबाइल OS (Android)।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">6. Describe the role of the Central Processing Unit (CPU) and its components.</span>
+        <p class="answer"><strong>उत्तर:</strong> CPU कंप्यूटर का 'मस्तिष्क' है। इसके तीन भाग हैं: 1. <span class="highlight">ALU:</span> सभी गणितीय गणनाएं करता है। 2. <span class="highlight">CU:</span> सिस्टम को कंट्रोल करता है। 3. <span class="highlight">Memory Unit:</span> डेटा को अस्थायी रूप से स्टोर करता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">7. What are the different storage devices? Explain primary and secondary storage with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Primary Storage</span> (RAM) अस्थायी होती है और काम करते वक्त डेटा रखती है। <span class="highlight">Secondary Storage</span> (Hard Disk, SSD) स्थायी होती है जिसमें डेटा बिजली जाने के बाद भी सुरक्षित रहता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">8. Explain programming languages and their types. How do they differ from human languages?</span>
+        <p class="answer"><strong>उत्तर:</strong> ये कंप्यूटर को निर्देश देने की भाषाएं हैं। Low-level (मशीन कोड) और High-level (Python, C++)। ये मानव भाषा से अलग हैं क्योंकि इनका व्याकरण (सिंटैक्स) बहुत सख्त होता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">9. Discuss computer viruses, their types, and how they spread. How can they be prevented?</span>
+        <p class="answer"><strong>उत्तर:</strong> वायरस हानिकारक प्रोग्राम हैं। प्रकार: Worms, Trojan Horse। ये इंटरनेट या पेन ड्राइव से फैलते हैं। रोकथाम के लिए एंटीवायरस और फायरवॉल का उपयोग करना चाहिए और सॉफ्टवेयर अपडेट रखना चाहिए।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">10. Explain the concept of the Internet, IP addresses, and different ways to connect to the internet.</span>
+        <p class="answer"><strong>उत्तर:</strong> इंटरनेट नेटवर्क का जाल है। <span class="highlight">IP Address</span> हर डिवाइस का डिजिटल पता है। जुड़ने के तरीके: Wi-Fi, ब्रॉडबैंड (Fiber), डायल-अप और मोबाइल डेटा (4G/5G)।</p>
+    </div>
+
+    <div class="subject-header">Subject 7: Introduction to Cyber Security</div>
+
+    <div class="qa-section">
+        <span class="question">1. Explain the concept of Cyberspace and its architecture. How does web technology facilitate communication and data transfer?</span>
+        <p class="answer"><strong>उत्तर:</strong> साइबरस्पेस एक आभासी वातावरण है जहाँ इंटरनेट के जरिए डेटा का आदान-प्रदान होता है। वेब तकनीक (HTTP/HTTPS) डेटा को एन्क्रिप्ट करके सुरक्षित रूप से एक स्थान से दूसरे स्थान तक पहुँचाती है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">2. Discuss major challenges in cyber security. What measures can be taken to protect sensitive data on the internet?</span>
+        <p class="answer"><strong>उत्तर:</strong> प्रमुख चुनौतियां हैकिंग, फिशिंग और रैंसमवेयर हैं। सुरक्षा के लिए मज़बूत पासवर्ड, 2-फैक्टर ऑथेंटिकेशन (2FA) और एन्क्रिप्शन का उपयोग करना अनिवार्य है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">3. What are the different types of cybercrimes? Explain cybercrimes against individuals, organizations, and government entities with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> व्यक्तियों के खिलाफ (ब्लैकमेलिंग), संगठनों के खिलाफ (डेटा चोरी) और सरकार के खिलाफ (साइबर-आतंकवाद या डेटा हैकिंग)। ये सभी डिजिटल अपराध की श्रेणी में आते हैं।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">4. Describe the IT Act 2000 and its amendments. How does it help in controlling cybercrime in India?</span>
+        <p class="answer"><strong>उत्तर:</strong> यह भारत का मुख्य कानून है जो साइबर अपराधों को रोकता है। इसमें हैकिंग, डेटा चोरी और अश्लीलता के लिए जेल और जुर्माने का प्रावधान है, जिससे डिजिटल सुरक्षा बनी रहती है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">5. How do social media platforms pose security risks? Discuss various privacy concerns and best practices to ensure social media security.</span>
+        <p class="answer"><strong>उत्तर:</strong> सोशल मीडिया पर निजी जानकारी लीक होने का खतरा रहता है। सुरक्षा के लिए प्रोफाइल को प्राइवेट रखें, अनजान लोगों की फ्रेंड रिक्वेस्ट न लें और अपनी लोकेशन शेयर करने से बचें।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">6. Explain the various types of digital payment methods. What are the common frauds associated with digital transactions, and how can they be prevented?</span>
+        <p class="answer"><strong>उत्तर:</strong> विधियाँ: UPI (GPay), नेट बैंकिंग, कार्ड। फ्रॉड: फेक QR कोड, OTP स्कैम। बचाव: कभी भी अपना PIN या OTP किसी को न बताएं और हमेशा आधिकारिक एप्स का ही उपयोग करें।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">7. Discuss the role of RBI guidelines in securing digital payments. How do these guidelines protect customers from unauthorized banking transactions?</span>
+        <p class="answer"><strong>उत्तर:</strong> RBI ने 'जीरो लायबिलिटी' की नीति दी है। अगर ग्राहक की गलती के बिना अनधिकृत ट्रांजैक्शन होता है, तो बैंक को पैसे वापस करने होते हैं, बशर्ते समय पर शिकायत की गई हो।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">8. What are firewalls and antivirus programs? How do they help in enhancing cyber security for individuals and organizations?</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Firewall</span> बाहरी नेटवर्क हमलों को रोकता है। <span class="highlight">Antivirus</span> फाइलों को स्कैन कर वायरस को खत्म करता है। ये दोनों सुरक्षा के दोहरे कवच की तरह काम करते हैं।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">9. Explain the importance of security patch management and password policies. Why are they critical for securing digital devices?</span>
+        <p class="answer"><strong>उत्तर:</strong> सिक्योरिटी पैच सॉफ्टवेयर की कमियों को भरते हैं। मज़बूत पासवर्ड पॉलिसी (अक्षर, नंबर और सिम्बल का मेल) हैकर्स के लिए घुसपैठ करना लगभग नामुमकिन बना देती है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">10. How can organizations and individuals ensure Wi-Fi security? Discuss basic security policies and permissions that should be configured.</span>
+        <p class="answer"><strong>उत्तर:</strong> राउटर का डिफ़ॉल्ट पासवर्ड बदलें, WPA2/WPA3 एन्क्रिप्शन का उपयोग करें और सार्वजनिक वाई-फाई (Public Wi-Fi) पर कभी भी बैंकिंग का काम न करें।</p>
+    </div>
+
+    <div class="subject-header">Subject 8: Windows & MS Office</div>
+
+    <div class="qa-section">
+        <span class="question">1. Explain the features and benefits of Windows 10. How does it improve the user experience compared to previous versions?</span>
+        <p class="answer"><strong>उत्तर:</strong> Windows 10 में स्टार्ट मेनू, कोर्टाना वॉइस असिस्टेंट और माइक्रोसॉफ्ट एज ब्राउज़र है। यह विंडोज 7 और 8 की तुलना में बहुत तेज़, सुरक्षित और मल्टी-टास्किंग के लिए बेहतर है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">2. Describe the installation process of Windows 10. What are the minimum system requirements for installation?</span>
+        <p class="answer"><strong>उत्तर:</strong> बूट मीडिया (USB) का उपयोग करें, भाषा चुनें, और ड्राइव पर विंडोज इंस्टॉल करें। आवश्यकता: 1GHz प्रोसेसर, 1GB RAM (32-bit), और 20GB खाली डिस्क स्पेस।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">3. What are the roles of Cortana, File Explorer, and Quick Actions in Windows 10? How do these features enhance productivity?</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Cortana</span> वॉइस कमांड से काम करती है। <span class="highlight">File Explorer</span> फाइलों को व्यवस्थित करता है। <span class="highlight">Quick Actions</span> से वाई-फाई और ब्लूटूथ जैसे फीचर्स को एक क्लिक में कंट्रोल किया जा सकता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">4. Explain user management and parental controls in Windows 10. How do they assist in system security?</span>
+        <p class="answer"><strong>उत्तर:</strong> यूजर मैनेजमेंट से हर यूजर का अलग अकाउंट और पासवर्ड होता है। पैरेंटल कंट्रोल से बच्चों के इंटरनेट उपयोग और स्क्रीन टाइम को नियंत्रित किया जा सकता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">5. What are the various applications in the Microsoft Office Suite? Explain the roles of MS Word, MS Excel, and MS PowerPoint.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">MS Word:</span> लेटर और रिपोर्ट बनाने के लिए। <span class="highlight">MS Excel:</span> डेटा गणना और टेबल के लिए। <span class="highlight">MS PowerPoint:</span> प्रेजेंटेशन और स्लाइड्स बनाने के लिए।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">6. Describe the interface of MS Word 2019. How do OneDrive, text formatting, and page layout assist in document management?</span>
+        <p class="answer"><strong>उत्तर:</strong> वर्ड का इंटरफेस 'रिबन' आधारित है। <span class="highlight">OneDrive</span> फाइलों को क्लाउड पर सेव करता है। <span class="highlight">Formatting</span> से टेक्स्ट सुंदर बनता है और <span class="highlight">Page Layout</span> प्रिंटिंग सेटिंग्स में मदद करता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">7. Explain the use of functions and formulas in MS Excel 2019. How do relative and absolute references work?</span>
+        <p class="answer"><strong>उत्तर:</strong> फॉर्मूला (जैसे =A1+B1) गणना करता है। <span class="highlight">Relative Reference</span> कॉपी करने पर सेल बदल देता है, जबकि <span class="highlight">Absolute Reference</span> ($A$1) सेल को फिक्स रखता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">8. How do animations and transitions work in MS PowerPoint 2019? How do they enhance the quality of a presentation?</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Animations</span> स्लाइड के अंदर की चीज़ों पर प्रभाव डालते हैं। <span class="highlight">Transitions</span> स्लाइड बदलने के तरीके पर लगते हैं। ये प्रेजेंटेशन को आकर्षक और पेशेवर बनाते हैं।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">9. What is Office 365, and how does it differ from traditional MS Office versions? What are its key features?</span>
+        <p class="answer"><strong>उत्तर:</strong> Office 365 सब्सक्रिप्शन आधारित है और हमेशा अपडेट रहता है। इसमें 1TB क्लाउड स्टोरेज और ऑनलाइन सहयोग (Real-time collaboration) जैसी आधुनिक सुविधाएं हैं।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">10. How does collaboration work in Office 2019? Explain features like Track Changes, SmartArt, and document protection.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Track Changes</span> एडिटिंग को रिकॉर्ड करता है। <span class="highlight">SmartArt</span> ग्राफिक्स बनाने में मदद करता है। <span class="highlight">Protection</span> से फाइल पर पासवर्ड लगाया जा सकता है।</p>
+    </div>
+
+    <div class="subject-header">Subject 9: Objects Oriented Programming with C++</div>
+
+    <div class="qa-section">
+        <span class="question">1. Explain the concept of Object-Oriented Programming (OOP) in C++ and discuss its advantages with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> OOP एक ऐसी तकनीक है जो प्रोग्राम को 'ऑब्जेक्ट्स' में बांटती है। इसके लाभ: डेटा सुरक्षा, कोड का दोबारा उपयोग (Reusability) और जटिलता कम करना। उदाहरण: 'Student' क्लास और उसके ऑब्जेक्ट्स।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">2. Describe various types of C++ compilers and explain their roles in program development.</span>
+        <p class="answer"><strong>उत्तर:</strong> कंपाइलर (जैसे Turbo C++, GCC) सोर्स कोड को मशीन कोड में बदलता है। ये कोड की गलतियां (Errors) चेक करते हैं और प्रोग्राम चलाने योग्य फाइल (.exe) बनाते हैं।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">3. What are arrays in C++? Explain single-dimensional and multi-dimensional arrays with examples.</span>
+                <p class="answer"><strong>उत्तर:</strong> ऐरे एक ही प्रकार के डेटा का संग्रह है। <span class="highlight">Single-dimensional:</span> एक सीधी कतार (उदा: int a[5])। <span class="highlight">Multi-dimensional:</span> एक टेबल या मैट्रिक्स की तरह (उदा: int a[3][3])।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">4. Discuss the concept of pointers in C++ and explain how dynamic memory allocation is performed using pointers.</span>
+        <p class="answer"><strong>उत्तर:</strong> पॉइंटर एक वेरिएबल है जो दूसरे वेरिएबल का मेमोरी एड्रेस स्टोर करता है। <span class="highlight">new</span> और <span class="highlight">delete</span> कीवर्ड का उपयोग करके रनटाइम पर मेमोरी एलोकेट और डी-एलोकेट की जाती है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">5. How do constructors and destructors work in C++? Explain with an example.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Constructor</span> ऑब्जेक्ट बनते ही अपने आप चलता है (वैल्यू सेट करने के लिए)। <span class="highlight">Destructor</span> ऑब्जेक्ट खत्म होने पर चलता है ताकि मेमोरी खाली की जा सके।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">6. Explain function overloading and operator overloading in C++. Provide suitable examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> <span class="highlight">Function Overloading:</span> एक नाम के कई फंक्शन। <span class="highlight">Operator Overloading:</span> ऑपरेटर्स (+, -) को नया काम सिखाना, जैसे दो स्ट्रिंग्स को जोड़ना।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">7. What is inheritance in C++? Explain different types of inheritance with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> एक क्लास (Child) द्वारा दूसरी क्लास (Parent) के गुणों को अपनाना। प्रकार: Single (एक पैरेंट), Multiple (दो पैरेंट), और Multilevel (दादा-बाप-बेटा)।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">8. Explain the concept of polymorphism in C++ and differentiate between compile-time and runtime polymorphism.</span>
+        <p class="answer"><strong>उत्तर:</strong> 'एक नाम, अनेक रूप'। <span class="highlight">Compile-time</span> (ओवरलोडिंग) तेज़ होता है। <span class="highlight">Runtime</span> (वर्चुअल फंक्शन) अधिक लचीला है और निर्णय प्रोग्राम चलते समय लिया जाता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">9. What are friend functions and friend classes in C++? Explain their use with examples.</span>
+        <p class="answer"><strong>उत्तर:</strong> फ्रेंड फंक्शन क्लास का हिस्सा न होकर भी उसके प्राइवेट डेटा को देख सकता है। यह दो अलग-अलग क्लासेज के बीच डेटा साझा करने में उपयोगी होता है।</p>
+    </div>
+
+    <div class="qa-section">
+        <span class="question">10. Discuss the C++ input/output system and explain the use of manipulators in formatting output.</span>
+        <p class="answer"><strong>उत्तर:</strong> C++ iostream लाइब्रेरी (cin, cout) का उपयोग करता है। <span class="highlight">Manipulators</span> जैसे endl और setw आउटपुट को स्क्रीन पर व्यवस्थित और सुंदर दिखाने के लिए उपयोग होते हैं।</p>
+    </div>
+    </div>
 
     <div class="footer">
         <h3><a href="second.html">Next Page</a></h3>
